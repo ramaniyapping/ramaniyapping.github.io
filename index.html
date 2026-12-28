@@ -1,75 +1,90 @@
 <!DOCTYPE html>
-<!--ummm okay yeah im addicted to this color palette lol, ini teks dalam bahasa Indonesia dan aku bukan mau share pengalaman aku bljr atau gimana-->
+<!-- font, font-family, font-size, font-weight: bold;, font-style, text-decoration: underline;, text-align, line-height
+Ini pertama kali aku buat kayak gini...
+aku belajar dari Khan Academy:D
+aku mulai belajar coding basic tanggal sekarang 2026/12/25 ok! -->
 <html>
-    <head>
-        <meta charset="utf-8">
-        <title>Projek: Blog</title>
-        <link rel="stylesheet" href="style.css">
-        <style>
-            img {display: block;
-                width: 250px;
-                margin: 0 auto;}
-            body {background-color: beige;
-                font-family: 'Gill Sans MT';}
-            h1 {background-color: aquamarine;
-                color: hotpink;
-                font-style: italic;
-                text-align: center;}
-            h2 {background-color: hotpink;
-                color: yellow;}
-            h3 {color: hotpink;
-                background-color: yellow;
-                text-align: center;}
-            h5 {font-style: italic;
-                font-family: 'times new roman';}
-            p {background-color: aliceblue;
-                font-family: 'Times New Roman', Times, serif;}
-        </style>
-    </head>
-    <body>
-        <h1>Rafle's Blog.</h1>
+<head>
+    <meta charset="utf-8">
+    <title>Penjelasan Kucing: Imut!</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    body {
+        background-color: bisque; 
+        font-family: cursive;}
+    h1 {
+        background-color: rgb(228, 167, 101); 
+        color: rgb(61, 121, 212)
+    }
+    h2 {color: rgb(210, 75, 75)}
+    .aliceblue {
+        background-color: aliceblue;
+        font-style: italic;
+    }
+    #informasi-umum {background-color: rgb(228, 167, 101)}
+    .tiga {background-color:aquamarine;}
+    </style>
+</head>
+<body>
+    <h1>Tentang Kucing!</h1>
+    <img src="https://cdn.kastatic.org/third_party/javascript-khansrc/live-editor/build/images/animals/cat.png" alt="A grey-brownish cat" width="350">
 
-        <img src="download.jpg" alt="Dua kelinci yang saling menyayangi." width="250">
+    <ul>
+        <a href="#informasi-umum"><li>Informasi umum</a>
+        <a href="#alasan-menyukainya"><li>Alasan manusia menyukainya!</a>
+        <a href="#top-three"><li><em>Top three</em> jenis kucing!</a>
+        <a href="#nama-kucing"><li>Kucing-kucing yang saya miliki!</a>
+    </ul>
 
-        <h3>Contents:</h3>
-        <ul>
-            <a href="#pertama"><li>Postingan pertama</li></a>
-            <a href="#kedua"><li>Postingan kedua</li></a>
-            <a href="#ketiga"><li>Postingan ketiga</li></a>
-        </ul>
-        
-        <h2 id="pertama">That Time</h2>
-        <h5>Kamis, 17 Maret 2022.</h5>
-        <p>
-        Saat matahari memeluk manusia dan menyambut mereka pada pagi hari, kami berdua terisolasi dalam ruangan kompetisi.<br><br>
-        Tak terhitung seberapa banyak lawanku yang kalah, tak terhitung pula seberapa banyak aku kalah dengannya.<br><br>
-        Aku sangat jelus setiapku pandang tangannya yang selalu memenangkan perlombaan kami berdua.<br><br>
-        Panas hatiku bukan karena aku membenci kelebihannya, tetapi sebab aku membenci diriku sendiri. "Kenapa aku tidak memiliki kelebihan itu?"
-        </p>
-        
-        <h2 id="kedua">Alone</h2>
-        <h5>Kamis, 28 September 2023.</h5>
-        <p>
-        Acara merayakan kelulusan SMA berlalu begitu cepat dan sontak, aku bahkan belum dapat kesempatan melampauinya.<br><br>
-        Aku terus mengikuti perlombaan, berharap bertemu ia lagi.<br><br>
-        Semuanya membosankan. Aku selalu menang dan tak bertemu yang setingkat denganku seperti ia.
-        </p>
+    <h2 id="informasi-umum">Informasi umum</h2>
+    <p class="aliceblue"><strong>Kucing adalah hewan berbulu</strong> yang sangat lucu!
+    <br>Mereka sering dipelihara manusia sebagai teman kecil mereka!
+    <br>Banyak sekali jenis-jenis kucing dan warna-warna kucing!</p>
 
-        <h2 id="ketiga">Meet Her Again</h2>
-        <h5>Jumat, 5 Februari 2027.</h5>
-        <p>
-        Angin dingin yang mencekam badanku saat aku berjalan kaki untuk perjalanan pulang terus memperingatiku kalau akan hujan dan aku mengabaikannya.<br><br>
-        Udara hangat abu-abu sekilas menyentuh tanganku. Seseorang sedang merokok di pinggir jalan saat ingin hujan.<br><br>
-        "Erasins...?" Mataku menangkap wajah seseorang, tak sengajaku bergumam namanya yang selalu mengalahkanku.<br><br>
-        Ternyata benar ia Erasins. Ia terus bertutur tentang kemenanganku setelah lulus. Aku bertanya, "Kenapa kamu tidak mengikuti kompetisi lagi?"<br><br>
-        ...<br><br>
-        "Ayahku tidak mampu membayar turnamen dan menjual peralatan hobiku."<br><br>
-        ...<br><br>
-        <em>Akan selalu ada seseorang yang melampauimu</em>, mungkin saja mereka tidak punya kesempatan untuk melewatimu.
-        </p>
+    <h2 class="tiga" id="alasan-menyukainya">Alasan manusia menyukainya!</h2>
+    <ul class="aliceblue">
+        <li>Bulu mereka lembut!</li>
+        <li>Mereka memiliki tampilan imut!</li>
+        <li>Mereka memberi rasa nyaman!</li>
+    </ul>
 
-        <a href="index.html">
-            <img src="Screenshot 2026-12-21 164957.png" Alt="Also read - 'Penjelasan Kucing: Imut!'">
-        </a>
-    </body>
+    <h2 class="tiga" id="top-three"><em>Top three</em> jenis kucing!</h2>
+    <ol class="aliceblue">
+        <li><em>British short-hair</em>
+        <li><em>Ragdoll</em>
+        <li><em>Munchkin</em>
+    </ol>
+
+    <h2 class="tiga" id="nama-kucing">Kucing-kucing yang saya miliki!</h2>
+    <table class="aliceblue">
+        <thead>
+            <tr>
+                <th>Nama kucing</th>
+                <th>Spesies</th>
+                <th>Warna</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Rafle</td>
+                <td>Siamese</td>
+                <td>Putih-hitam</td>
+            </tr>
+            <tr>
+                <td>Awnsens</td>
+                <td>Persia</td>
+                <td>Jingga</td>
+            </tr>
+            <tr>
+                <td>Ensins</td>
+                <td>Scottish Fold</td>
+                <td>Abu-abu</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <a href="halaman2.html">
+        <img src="Screenshot 2026-12-21 164957.png" Alt="Also read - '@Ramniya's GoBlog'" width="250">
+    </a>
+</body>
 </html>
